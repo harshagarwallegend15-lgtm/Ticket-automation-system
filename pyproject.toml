@@ -1,2 +1,16 @@
+[project]
+name = "ticket-automation"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "email-validator",
+    "pydantic",
+    "python-dotenv",
+    "langchain-core",
+    "langchain-groq",
+]
+
 [tool.vercel]
 entrypoint = "api:app"
