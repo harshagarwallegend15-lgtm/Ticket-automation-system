@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+email-validator
+pydantic
+python-dotenv
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-openai
+langchain-google-genai
+langchain-anthropic
+langchain-ollama
+langchain-huggingface
